@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>回家啦</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <main class="homecoming-page">
+    <section class="hero" aria-labelledby="page-title">
+      <p class="eyebrow">从高铁站到家的温柔一程</p>
+      <h1 id="page-title">回家啦</h1>
+    </section>
+
+    <section class="photo-wall" aria-label="回家照片">
+      <article class="flip-card" tabindex="0" aria-label="第一张照片，悬停或点击查看背面">
+        <div class="flip-card-inner">
+          <div class="flip-card-face flip-card-front">
+            <img src="image/43b77c6111176a09142e40c84beab3a4.jpg" alt="爸妈从高铁站出来的照片">
+            <p class="caption">第一张</p>
+          </div>
+          <div class="flip-card-face flip-card-back">
+            <p class="card-kicker">高铁站出站口</p>
+            <h2>终于出站啦！</h2>
+            <p>一路奔波都值得，看到熟悉的人，心一下就踏实了。</p>
+            <time datetime="2026-05-20">2026.05.20</time>
+          </div>
+        </div>
+      </article>
+
+      <article class="flip-card" tabindex="0" aria-label="第二张照片，悬停或点击查看背面">
+        <div class="flip-card-inner">
+          <div class="flip-card-face flip-card-front">
+            <img src="image/ac533ac9b3568f03928e7216682b4566.jpg" alt="爸妈回家路上的照片">
+            <p class="caption">第二张</p>
+          </div>
+          <div class="flip-card-face flip-card-back">
+            <p class="card-kicker">回家的路上</p>
+            <h2>一起回家</h2>
+            <p>车窗外的风景慢慢后退，家里的灯和热饭越来越近。</p>
+            <time datetime="2026-05-20">2026.05.20</time>
+          </div>
+        </div>
+      </article>
+
+      <article class="flip-card" tabindex="0" aria-label="第三张照片，悬停或点击查看背面">
+        <div class="flip-card-inner">
+          <div class="flip-card-face flip-card-front">
+            <img src="image/d003ad7ad65951b6fad85623e4767a1f.jpg" alt="爸妈平安到家的照片">
+            <p class="caption">第三张</p>
+          </div>
+          <div class="flip-card-face flip-card-back">
+            <p class="card-kicker">平安到家</p>
+            <h2>开饭啦！</h2>
+            <p>门一开，烟火气就接住了所有疲惫。欢迎回家。</p>
+            <time datetime="2026-05-20">2026.05.20</time>
+          </div>
+        </div>
+      </article>
+    </section>
+
+    <section class="rail-journey" aria-labelledby="rail-title">
+      <div class="rail-heading">
+        <p class="eyebrow">高铁回家路</p>
+        <h2 id="rail-title">接爸妈回家的小列车</h2>
+      </div>
+
+      <div class="rail-stage" style="--train-progress: 0%; --train-offset: 0%;">
+        <div class="station station-start" aria-label="始发站，高铁站">
+          <span class="station-icon" aria-hidden="true">站</span>
+          <span>始发站</span>
+          <strong>高铁站</strong>
+        </div>
+
+        <div class="track-wrap" aria-hidden="true">
+          <div class="track"></div>
+          <div class="train">
+            <div class="train-nose"></div>
+            <div class="train-body">
+              <span></span>
+              <span></span>
+              <span></span>
+            </div>
+          </div>
+        </div>
+
+        <div class="station station-end" aria-label="终点站，温馨的家">
+          <span class="station-icon home-icon" aria-hidden="true">家</span>
+          <span>终点站</span>
+          <strong>温馨的家</strong>
+        </div>
+      </div>
+
+      <button class="train-button" type="button" id="trainButton">出发！接爸妈回家</button>
+      <p class="journey-status" id="journeyStatus" aria-live="polite">列车已在高铁站等候出发。</p>
+    </section>
+
+    <section class="love-panel" aria-label="送上爱心互动">
+      <button class="love-button" type="button" id="loveButton">
+        <span class="heart" aria-hidden="true">♥</span>
+        <span>送上爱心</span>
+      </button>
+      <p class="love-count" aria-live="polite">已经收到 <strong id="loveCount">0</strong> 颗爱心</p>
+      <p class="toast" id="toast" role="status" aria-live="polite">爱心已送达，爸妈辛苦啦！</p>
+    </section>
+  </main>
+
+  <div class="arrival-modal" id="arrivalModal" aria-hidden="true">
+    <div class="arrival-fireworks" aria-hidden="true">
+      <span></span>
+      <span></span>
+      <span></span>
+      <span></span>
+      <span></span>
+      <span></span>
+    </div>
+    <div class="arrival-dialog" role="dialog" aria-modal="true" aria-labelledby="arrivalTitle">
+      <p class="arrival-kicker">到站提醒</p>
+      <h2 id="arrivalTitle">叶玮顺利到家啦！🏡❤️</h2>
+      <p>这一程圆满抵达，家里的灯也亮起来了。</p>
+      <button class="arrival-close" type="button" id="arrivalClose">收下这份温暖</button>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
